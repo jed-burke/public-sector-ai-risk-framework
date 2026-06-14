@@ -1,0 +1,17 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary and generated files
+~$*
+*.tmp
+*.bak
+*.log
+
+# Local working folders
+render_*/
+qa_*/
+__pycache__/
